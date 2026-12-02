@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1160" height="660" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1160" height="58" fill="#0f172a"/>
+  <text x="28" y="36" fill="#ffffff" font-size="20" font-weight="700">TO-BE Process Model: Smart Building Service Management System (BPMN Swimlane)</text>
+  <text x="940" y="35" fill="#94a3b8" font-size="12">DOC-PM-TOBE-001</text>
+
+  <!-- Swimlanes -->
+  <rect x="20" y="74" width="1120" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="74" width="145" height="106" rx="8" fill="#dbeafe"/>
+  <text x="92" y="132" text-anchor="middle" fill="#1e3a8a" font-size="13" font-weight="700">Employee</text>
+
+  <rect x="20" y="190" width="1120" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="190" width="145" height="106" rx="8" fill="#dcfce7"/>
+  <text x="92" y="238" text-anchor="middle" fill="#14532d" font-size="13" font-weight="700">SBSM System</text>
+  <text x="92" y="256" text-anchor="middle" fill="#14532d" font-size="11">(Automated)</text>
+
+  <rect x="20" y="306" width="1120" height="110" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="306" width="145" height="110" rx="8" fill="#e0e7ff"/>
+  <text x="92" y="356" text-anchor="middle" fill="#312e81" font-size="13" font-weight="700">Facilities</text>
+  <text x="92" y="374" text-anchor="middle" fill="#312e81" font-size="13" font-weight="700">Coordinator</text>
+
+  <rect x="20" y="426" width="1120" height="110" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="426" width="145" height="110" rx="8" fill="#fef3c7"/>
+  <text x="92" y="476" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Maintenance</text>
+  <text x="92" y="494" text-anchor="middle" fill="#78350f" font-size="13" font-weight="700">Technician</text>
+
+  <rect x="20" y="546" width="1120" height="96" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="546" width="145" height="96" rx="8" fill="#f3e8ff"/>
+  <text x="92" y="590" text-anchor="middle" fill="#581c87" font-size="13" font-weight="700">Manager &amp;</text>
+  <text x="92" y="608" text-anchor="middle" fill="#581c87" font-size="13" font-weight="700">Admin</text>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <!-- Employee -->
+  <rect x="190" y="94" width="185" height="66" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="282" y="121" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">1. Submit Portal Form</text>
+  <text x="282" y="140" text-anchor="middle" font-size="11" fill="#1d4ed8">Bldg, Floor, Cat, Photo</text>
+
+  <rect x="920" y="94" width="195" height="66" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="1017" y="121" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">8. Track Live Status</text>
+  <text x="1017" y="140" text-anchor="middle" font-size="11" fill="#1d4ed8">Timeline &amp; Resolution Note</text>
+
+  <!-- System -->
+  <rect x="190" y="210" width="185" height="66" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="282" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">2. Validate &amp; Ticket ID</text>
+  <text x="282" y="255" text-anchor="middle" font-size="11" fill="#15803d">SBSM-YYYY-NNNN + SLA</text>
+
+  <rect x="430" y="210" width="185" height="66" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="522" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">4. Log Assignment Audit</text>
+  <text x="522" y="255" text-anchor="middle" font-size="11" fill="#15803d">assigned_at + Notify Tech</text>
+
+  <rect x="745" y="210" width="210" height="66" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="850" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">7. Compute SLA &amp; Close</text>
+  <text x="850" y="255" text-anchor="middle" font-size="11" fill="#15803d">resolved_at + sla_met + Audit</text>
+
+  <!-- Coordinator -->
+  <rect x="330" y="328" width="205" height="66" rx="6" fill="#eef2ff" stroke="#4f46e5"/>
+  <text x="432" y="354" text-anchor="middle" font-size="12" font-weight="600" fill="#312e81">3. Triage &amp; Assign Tech</text>
+  <text x="432" y="373" text-anchor="middle" font-size="11" fill="#4338ca">Filter, Priority, Workload</text>
+
+  <!-- Technician -->
+  <rect x="460" y="448" width="195" height="66" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="557" y="474" text-anchor="middle" font-size="12" font-weight="600" fill="#713f12">5. Execute Work</text>
+  <text x="557" y="493" text-anchor="middle" font-size="11" fill="#854d0e">In Progress / On Hold</text>
+
+  <rect x="720" y="448" width="215" height="66" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="827" y="474" text-anchor="middle" font-size="12" font-weight="600" fill="#713f12">6. Resolve with Notes</text>
+  <text x="827" y="493" text-anchor="middle" font-size="11" fill="#854d0e">Mandatory Notes -> Resolved</text>
+
+  <!-- Manager & Admin -->
+  <rect x="190" y="564" width="240" height="60" rx="6" fill="#faf5ff" stroke="#9333ea"/>
+  <text x="310" y="590" text-anchor="middle" font-size="12" font-weight="600" fill="#581c87">Admin: Master Rules &amp; RBAC</text>
+  <text x="310" y="608" text-anchor="middle" font-size="11" fill="#7e22ce">Users, Categories, SLA Rules</text>
+
+  <rect x="720" y="564" width="280" height="60" rx="6" fill="#faf5ff" stroke="#9333ea"/>
+  <text x="860" y="590" text-anchor="middle" font-size="12" font-weight="600" fill="#581c87">9. Manager KPI &amp; Power BI Insights</text>
+  <text x="860" y="608" text-anchor="middle" font-size="11" fill="#7e22ce">SLA %, Backlog, Workload, Trends</text>
+
+  <!-- Connectors -->
+  <line x1="282" y1="160" x2="282" y2="208" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="350" y1="276" x2="390" y2="326" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="470" y1="328" x2="500" y2="278" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="535" y1="276" x2="557" y2="446" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="655" y1="481" x2="718" y2="481" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="840" y1="448" x2="840" y2="278" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="905" y1="210" x2="965" y2="162" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="895" y1="276" x2="895" y2="562" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <line x1="265" y1="564" x2="265" y2="278" stroke="#9333ea" stroke-width="1.8" stroke-dasharray="4,4" marker-end="url(#arr)"/>
+</svg>

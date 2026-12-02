@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="1100" height="660" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="660" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1100" height="60" fill="#0f172a"/>
+  <text x="36" y="36" fill="#ffffff" font-size="15" font-weight="700">SBSM Portal — Employee Ticket Tracking</text>
+  <text x="1050" y="36" text-anchor="end" fill="#93c5fd" font-size="12">Priya Nair (Employee)</text>
+
+  <text x="50" y="100" fill="#0f172a" font-size="19" font-weight="700">My Requests</text>
+  <rect x="810" y="78" width="240" height="36" rx="9" fill="#e2e8f0"/>
+  <text x="870" y="100" text-anchor="middle" fill="#475569" font-size="12">Submit Request</text>
+  <rect x="930" y="81" width="116" height="30" rx="7" fill="#ffffff"/>
+  <text x="988" y="100" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">My Requests</text>
+
+  <!-- Table -->
+  <rect x="50" y="128" width="1000" height="230" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="50" y="128" width="1000" height="38" rx="10" fill="#f1f5f9"/>
+  <text x="72" y="152" fill="#475569" font-size="11" font-weight="700">TICKET ID</text>
+  <text x="200" y="152" fill="#475569" font-size="11" font-weight="700">ISSUE &amp; LOCATION</text>
+  <text x="470" y="152" fill="#475569" font-size="11" font-weight="700">PRIORITY</text>
+  <text x="570" y="152" fill="#475569" font-size="11" font-weight="700">STATUS</text>
+  <text x="710" y="152" fill="#475569" font-size="11" font-weight="700">TECHNICIAN</text>
+  <text x="860" y="152" fill="#475569" font-size="11" font-weight="700">SLA DUE</text>
+  <text x="990" y="152" fill="#475569" font-size="11" font-weight="700">ACTION</text>
+
+  <!-- Row 1 -->
+  <text x="72" y="195" fill="#1d4ed8" font-size="12" font-weight="700">SBSM-2026-1251</text>
+  <text x="200" y="191" fill="#0f172a" font-size="12" font-weight="600">Conference room AC not cooling</text>
+  <text x="200" y="207" fill="#64748b" font-size="11">Apex Tower A • F04</text>
+  <rect x="470" y="182" width="54" height="22" rx="11" fill="#ffedd5"/><text x="497" y="197" text-anchor="middle" fill="#9a3412" font-size="11" font-weight="700">High</text>
+  <rect x="570" y="182" width="90" height="22" rx="11" fill="#ede9fe"/><text x="615" y="197" text-anchor="middle" fill="#5b21b6" font-size="11" font-weight="700">In Progress</text>
+  <text x="710" y="195" fill="#334155" font-size="12">Vikram Rao</text>
+  <text x="860" y="195" fill="#475569" font-size="11">2026-12-02 21:00</text>
+  <rect x="975" y="180" width="58" height="26" rx="6" fill="#eff6ff"/><text x="1004" y="197" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">Track</text>
+
+  <!-- Row 2 -->
+  <line x1="50" y1="225" x2="1050" y2="225" stroke="#e2e8f0"/>
+  <text x="72" y="255" fill="#1d4ed8" font-size="12" font-weight="700">SBSM-2026-1244</text>
+  <text x="200" y="251" fill="#0f172a" font-size="12" font-weight="600">Corridor LED panel flickering</text>
+  <text x="200" y="267" fill="#64748b" font-size="11">Apex Tower A • F02</text>
+  <rect x="470" y="242" width="62" height="22" rx="11" fill="#fef3c7"/><text x="501" y="257" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">Medium</text>
+  <rect x="570" y="242" width="76" height="22" rx="11" fill="#dcfce7"/><text x="608" y="257" text-anchor="middle" fill="#166534" font-size="11" font-weight="700">Resolved</text>
+  <text x="710" y="255" fill="#334155" font-size="12">Ramesh Patel</text>
+  <text x="860" y="255" fill="#475569" font-size="11">2026-12-01 18:30</text>
+  <rect x="975" y="240" width="58" height="26" rx="6" fill="#eff6ff"/><text x="1004" y="257" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">Track</text>
+
+  <!-- Detail Modal / Status Timeline Preview -->
+  <rect x="130" y="380" width="840" height="250" rx="16" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="130" y="380" width="840" height="44" rx="12" fill="#f8fafc"/>
+  <text x="155" y="407" fill="#1d4ed8" font-size="13" font-weight="700">Ticket Detail &amp; Audit Timeline — SBSM-2026-1251</text>
+  <text x="155" y="452" fill="#0f172a" font-size="12" font-weight="700">Lifecycle Audit Trail (StatusHistory)</text>
+  <circle cx="170" cy="482" r="5" fill="#2563eb"/>
+  <text x="188" y="486" fill="#0f172a" font-size="12" font-weight="600">Created (Open)</text>
+  <text x="188" y="502" fill="#64748b" font-size="11">Request submitted via SBSM portal by Priya Nair (Employee)</text>
+  <circle cx="170" cy="532" r="5" fill="#2563eb"/>
+  <text x="188" y="536" fill="#0f172a" font-size="12" font-weight="600">Open → Assigned</text>
+  <text x="188" y="552" fill="#64748b" font-size="11">Dispatched to Vikram Rao by Ananya Sharma (Coordinator)</text>
+  <circle cx="170" cy="582" r="5" fill="#2563eb"/>
+  <text x="188" y="586" fill="#0f172a" font-size="12" font-weight="600">Assigned → In Progress</text>
+  <text x="188" y="602" fill="#64748b" font-size="11">Technician arrived on Floor 4 and began AHU valve inspection</text>
+</svg>

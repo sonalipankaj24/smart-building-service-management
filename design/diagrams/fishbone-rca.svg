@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="560" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1100" height="54" fill="#1e293b"/>
+  <text x="28" y="34" fill="#ffffff" font-size="19" font-weight="700">Ishikawa (Fishbone) Root Cause Diagram — Maintenance Service Delays</text>
+  <text x="920" y="34" fill="#94a3b8" font-size="12">DOC-RCA-001</text>
+
+  <!-- Main Spine -->
+  <line x1="90" y1="295" x2="800" y2="295" stroke="#0f172a" stroke-width="4"/>
+  <polygon points="800,287 820,295 800,303" fill="#0f172a"/>
+
+  <!-- Effect Head -->
+  <rect x="822" y="235" width="250" height="120" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="947" y="275" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">Problem Effect</text>
+  <text x="947" y="298" text-anchor="middle" font-size="12" fill="#991b1b">Missed Tickets, Delayed</text>
+  <text x="947" y="316" text-anchor="middle" font-size="12" fill="#991b1b">Dispatch &amp; Zero SLA</text>
+  <text x="947" y="334" text-anchor="middle" font-size="12" fill="#991b1b">Visibility</text>
+
+  <!-- Top Bones: People & Process -->
+  <line x1="210" y1="115" x2="310" y2="295" stroke="#2563eb" stroke-width="3"/>
+  <rect x="130" y="75" width="160" height="38" rx="6" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="210" y="99" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">PEOPLE</text>
+  <text x="125" y="155" font-size="11.5" fill="#334155">- Informal calls/emails</text>
+  <text x="142" y="185" font-size="11.5" fill="#334155">- Verbal status updates</text>
+  <text x="160" y="215" font-size="11.5" fill="#334155">- Coordinator bottleneck</text>
+
+  <line x1="530" y1="115" x2="630" y2="295" stroke="#0d9488" stroke-width="3"/>
+  <rect x="450" y="75" width="160" height="38" rx="6" fill="#ccfbf1" stroke="#0d9488"/>
+  <text x="530" y="99" text-anchor="middle" font-size="14" font-weight="700" fill="#115e59">PROCESS</text>
+  <text x="445" y="155" font-size="11.5" fill="#334155">- No mandatory intake fields</text>
+  <text x="462" y="185" font-size="11.5" fill="#334155">- Manual tech availability check</text>
+  <text x="480" y="215" font-size="11.5" fill="#334155">- No SLA escalation trigger</text>
+
+  <!-- Bottom Bones: Technology & Data/Governance -->
+  <line x1="210" y1="475" x2="310" y2="295" stroke="#d97706" stroke-width="3"/>
+  <rect x="125" y="476" width="170" height="38" rx="6" fill="#fef3c7" stroke="#d97706"/>
+  <text x="210" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#78350f">TECHNOLOGY</text>
+  <text x="115" y="385" font-size="11.5" fill="#334155">- Offline local Excel log</text>
+  <text x="105" y="415" font-size="11.5" fill="#334155">- No unique Ticket ID engine</text>
+  <text x="95" y="445" font-size="11.5" fill="#334155">- No photo attachment upload</text>
+
+  <line x1="530" y1="475" x2="630" y2="295" stroke="#7c3aed" stroke-width="3"/>
+  <rect x="435" y="476" width="190" height="38" rx="6" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="530" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95">DATA &amp; GOVERNANCE</text>
+  <text x="435" y="385" font-size="11.5" fill="#334155">- Missing assign/resolve timestamps</text>
+  <text x="425" y="415" font-size="11.5" fill="#334155">- Duplicate / unlogged requests</text>
+  <text x="415" y="445" font-size="11.5" fill="#334155">- No KPI or trend dashboards</text>
+</svg>

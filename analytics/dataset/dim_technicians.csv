@@ -1,0 +1,7 @@
+technician_id,full_name,specialty,shift_window,is_available
+TECH-01,Vikram Rao,HVAC and Air Conditioning,08:00-18:00,1
+TECH-02,Ramesh Patel,Electrical Systems,08:00-18:00,1
+TECH-03,Suresh Iyer,Elevators and Lifts,07:00-17:00,1
+TECH-04,Deepak Singh,Plumbing and Water Leakage,08:00-18:00,1
+TECH-05,Karthik Menon,Access Control,09:00-19:00,1
+TECH-06,Manoj Kumar,General Building Maintenance,08:00-18:00,1

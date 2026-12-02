@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend
+application/frontend/node_modules/
+application/frontend/dist/
+
+# Runtime uploads & temp
+application/backend/uploads/*
+!application/backend/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db

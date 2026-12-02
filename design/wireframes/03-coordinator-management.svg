@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" width="1120" height="680" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="1120" height="680" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1120" height="60" fill="#0f172a"/>
+  <text x="36" y="36" fill="#ffffff" font-size="15" font-weight="700">SBSM Portal — Facilities Coordinator Workbench</text>
+  <text x="1080" y="36" text-anchor="end" fill="#93c5fd" font-size="12">Ananya Sharma (Coordinator)</text>
+
+  <!-- Workload Strip -->
+  <rect x="36" y="80" width="1048" height="92" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="54" y="102" fill="#64748b" font-size="10" font-weight="700">LIVE TECHNICIAN ACTIVE WORKLOAD</text>
+  <rect x="54" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="64" y="130" fill="#0f172a" font-size="11" font-weight="700">Vikram Rao</text><text x="64" y="148" fill="#2563eb" font-size="11" font-weight="700">HVAC • Active: 28</text>
+  <rect x="224" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="234" y="130" fill="#0f172a" font-size="11" font-weight="700">Ramesh Patel</text><text x="234" y="148" fill="#2563eb" font-size="11" font-weight="700">Electrical • Active: 21</text>
+  <rect x="394" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="404" y="130" fill="#0f172a" font-size="11" font-weight="700">Deepak Singh</text><text x="404" y="148" fill="#2563eb" font-size="11" font-weight="700">Plumbing • Active: 13</text>
+  <rect x="564" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="574" y="130" fill="#0f172a" font-size="11" font-weight="700">Karthik Menon</text><text x="574" y="148" fill="#2563eb" font-size="11" font-weight="700">Access • Active: 13</text>
+  <rect x="734" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="744" y="130" fill="#0f172a" font-size="11" font-weight="700">Suresh Iyer</text><text x="744" y="148" fill="#2563eb" font-size="11" font-weight="700">Elevators • Active: 12</text>
+  <rect x="904" y="112" width="160" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="914" y="130" fill="#0f172a" font-size="11" font-weight="700">Manoj Kumar</text><text x="914" y="148" fill="#2563eb" font-size="11" font-weight="700">General • Active: 8</text>
+
+  <!-- Filter Bar -->
+  <rect x="36" y="186" width="1048" height="58" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="52" y="198" width="230" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="219" fill="#94a3b8" font-size="12">Search Ticket ID or keyword...</text>
+  <rect x="295" y="198" width="150" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1"/><text x="307" y="219" fill="#0f172a" font-size="12">Status: Open Backlog</text>
+  <rect x="457" y="198" width="130" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1"/><text x="469" y="219" fill="#0f172a" font-size="12">Priority: All</text>
+  <rect x="599" y="198" width="150" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1"/><text x="611" y="219" fill="#0f172a" font-size="12">Building: All</text>
+  <rect x="761" y="198" width="160" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1"/><text x="773" y="219" fill="#0f172a" font-size="12">Category: All</text>
+  <rect x="935" y="198" width="132" height="34" rx="7" fill="#fef2f2" stroke="#fca5a5"/><text x="1001" y="219" text-anchor="middle" fill="#991b1b" font-size="12" font-weight="600">[ ] Overdue Only</text>
+
+  <!-- Queue Table -->
+  <rect x="36" y="258" width="1048" height="390" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="36" y="258" width="1048" height="38" rx="10" fill="#f1f5f9"/>
+  <text x="54" y="282" fill="#475569" font-size="11" font-weight="700">TICKET ID</text>
+  <text x="180" y="282" fill="#475569" font-size="11" font-weight="700">ISSUE &amp; BUILDING</text>
+  <text x="460" y="282" fill="#475569" font-size="11" font-weight="700">PRIORITY</text>
+  <text x="560" y="282" fill="#475569" font-size="11" font-weight="700">STATUS / SLA</text>
+  <text x="745" y="282" fill="#475569" font-size="11" font-weight="700">ASSIGNED TECH</text>
+  <text x="905" y="282" fill="#475569" font-size="11" font-weight="700">ACTIONS</text>
+
+  <text x="54" y="328" fill="#1d4ed8" font-size="12" font-weight="700">SBSM-2026-1250</text>
+  <text x="180" y="324" fill="#0f172a" font-size="12" font-weight="600">Entire floor HVAC blower tripped</text>
+  <text x="180" y="340" fill="#64748b" font-size="11">Apex Tower A • F05 • Priya Nair</text>
+  <rect x="460" y="316" width="64" height="22" rx="11" fill="#ffe4e6"/><text x="492" y="331" text-anchor="middle" fill="#9f1239" font-size="11" font-weight="700">Critical</text>
+  <rect x="560" y="316" width="68" height="22" rx="11" fill="#fef3c7"/><text x="594" y="331" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">On Hold</text>
+  <rect x="635" y="316" width="68" height="22" rx="11" fill="#dc2626"/><text x="669" y="331" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">OVERDUE</text>
+  <text x="745" y="328" fill="#334155" font-size="12">Vikram Rao</text>
+  <rect x="895" y="314" width="110" height="26" rx="6" fill="#eef2ff"/><text x="950" y="331" text-anchor="middle" fill="#4338ca" font-size="11" font-weight="700">Assign / Priority</text>
+
+  <line x1="36" y1="358" x2="1084" y2="358" stroke="#e2e8f0"/>
+  <text x="54" y="392" fill="#1d4ed8" font-size="12" font-weight="700">SBSM-2026-1249</text>
+  <text x="180" y="388" fill="#0f172a" font-size="12" font-weight="600">Single overhead LED panel flickering</text>
+  <text x="180" y="404" fill="#64748b" font-size="11">Crest Innovation Hub • F04 • Sneha Kapoor</text>
+  <rect x="460" y="380" width="64" height="22" rx="11" fill="#fef3c7"/><text x="492" y="395" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">Medium</text>
+  <rect x="560" y="380" width="56" height="22" rx="11" fill="#e0f2fe"/><text x="588" y="395" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="700">Open</text>
+  <text x="745" y="392" fill="#b45309" font-size="12" font-weight="700">Unassigned</text>
+  <rect x="895" y="378" width="110" height="26" rx="6" fill="#eef2ff"/><text x="950" y="395" text-anchor="middle" fill="#4338ca" font-size="11" font-weight="700">Assign / Priority</text>
+
+  <!-- Triage Modal Overlay Preview -->
+  <rect x="330" y="435" width="460" height="195" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="352" y="465" fill="#0f172a" font-size="13" font-weight="700">Triage Modal — Assign Technician / Override Priority</text>
+  <rect x="352" y="480" width="416" height="34" rx="7" fill="#f8fafc" stroke="#cbd5e1"/><text x="364" y="502" fill="#334155" font-size="12">Select Technician: Ramesh Patel — Electrical (21 active)</text>
+  <rect x="352" y="524" width="416" height="34" rx="7" fill="#f8fafc" stroke="#cbd5e1"/><text x="364" y="546" fill="#334155" font-size="12">Calibrate Priority: Medium → High (Recalculates SLA)</text>
+  <rect x="470" y="574" width="125" height="34" rx="7" fill="#d97706"/><text x="532" y="596" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Update Priority</text>
+  <rect x="606" y="574" width="162" height="34" rx="7" fill="#4f46e5"/><text x="687" y="596" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">Save Assignment</text>
+</svg>

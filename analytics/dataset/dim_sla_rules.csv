@@ -1,0 +1,5 @@
+priority,assignment_sla_hours,resolution_sla_hours,description
+Critical,1,4,"Immediate safety hazard, trapped elevator, main power/water outage"
+High,2,12,"Floor-level HVAC outage, active pipe leak, localized power trip"
+Medium,4,24,"Single-room cooling issue, zone lights, faulty internal badge reader"
+Low,8,72,"Minor fixture repair, single bulb replacement, cosmetic touch-up"

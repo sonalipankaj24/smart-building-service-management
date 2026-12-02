@@ -1,0 +1,1766 @@
+{
+  "Q01_Total_Ticket_Count": {
+    "title": "Total ticket count",
+    "row_count": 1,
+    "rows": [
+      {
+        "total_tickets": 1250
+      }
+    ]
+  },
+  "Q02_Open_vs_Closed": {
+    "title": "Open versus closed requests",
+    "row_count": 2,
+    "rows": [
+      {
+        "ticket_group": "Closed",
+        "ticket_count": 1140,
+        "pct_share": 91.2
+      },
+      {
+        "ticket_group": "Open",
+        "ticket_count": 110,
+        "pct_share": 8.8
+      }
+    ]
+  },
+  "Q03_SLA_Compliance_By_Priority": {
+    "title": "SLA compliance by priority",
+    "row_count": 4,
+    "rows": [
+      {
+        "priority": "Critical",
+        "target_sla_hours": 4,
+        "total_tickets": 156,
+        "evaluated_closed_tickets": 147,
+        "sla_met_count": 119,
+        "sla_breached_count": 28,
+        "sla_compliance_pct": 80.95
+      },
+      {
+        "priority": "High",
+        "target_sla_hours": 12,
+        "total_tickets": 354,
+        "evaluated_closed_tickets": 314,
+        "sla_met_count": 276,
+        "sla_breached_count": 38,
+        "sla_compliance_pct": 87.9
+      },
+      {
+        "priority": "Medium",
+        "target_sla_hours": 24,
+        "total_tickets": 498,
+        "evaluated_closed_tickets": 457,
+        "sla_met_count": 409,
+        "sla_breached_count": 48,
+        "sla_compliance_pct": 89.5
+      },
+      {
+        "priority": "Low",
+        "target_sla_hours": 72,
+        "total_tickets": 242,
+        "evaluated_closed_tickets": 222,
+        "sla_met_count": 206,
+        "sla_breached_count": 16,
+        "sla_compliance_pct": 92.79
+      }
+    ]
+  },
+  "Q04_Average_Assignment_Time": {
+    "title": "Average assignment time (hours)",
+    "row_count": 5,
+    "rows": [
+      {
+        "priority": "Critical",
+        "assigned_tickets": 156,
+        "avg_assignment_hours": 0.78
+      },
+      {
+        "priority": "High",
+        "assigned_tickets": 348,
+        "avg_assignment_hours": 1.44
+      },
+      {
+        "priority": "Low",
+        "assigned_tickets": 238,
+        "avg_assignment_hours": 5.41
+      },
+      {
+        "priority": "Medium",
+        "assigned_tickets": 493,
+        "avg_assignment_hours": 2.67
+      },
+      {
+        "priority": "OVERALL",
+        "assigned_tickets": 1235,
+        "avg_assignment_hours": 2.61
+      }
+    ]
+  },
+  "Q05_Average_Resolution_Time": {
+    "title": "Average resolution time (hours)",
+    "row_count": 5,
+    "rows": [
+      {
+        "priority": "Critical",
+        "resolved_tickets": 147,
+        "avg_resolution_hours": 3.07
+      },
+      {
+        "priority": "High",
+        "resolved_tickets": 314,
+        "avg_resolution_hours": 7.95
+      },
+      {
+        "priority": "Low",
+        "resolved_tickets": 222,
+        "avg_resolution_hours": 43.83
+      },
+      {
+        "priority": "Medium",
+        "resolved_tickets": 457,
+        "avg_resolution_hours": 16.04
+      },
+      {
+        "priority": "OVERALL",
+        "resolved_tickets": 1140,
+        "avg_resolution_hours": 17.55
+      }
+    ]
+  },
+  "Q06_Building_Volume": {
+    "title": "Building-wise maintenance volume",
+    "row_count": 4,
+    "rows": [
+      {
+        "building_id": "BLD-01",
+        "building_name": "Apex Tower A",
+        "total_requests": 427,
+        "open_requests": 35,
+        "closed_requests": 392,
+        "sla_compliance_pct": 88.27
+      },
+      {
+        "building_id": "BLD-02",
+        "building_name": "Apex Tower B",
+        "total_requests": 339,
+        "open_requests": 30,
+        "closed_requests": 309,
+        "sla_compliance_pct": 88.03
+      },
+      {
+        "building_id": "BLD-03",
+        "building_name": "Horizon Corporate Plaza",
+        "total_requests": 283,
+        "open_requests": 28,
+        "closed_requests": 255,
+        "sla_compliance_pct": 87.06
+      },
+      {
+        "building_id": "BLD-04",
+        "building_name": "Crest Innovation Hub",
+        "total_requests": 201,
+        "open_requests": 17,
+        "closed_requests": 184,
+        "sla_compliance_pct": 92.39
+      }
+    ]
+  },
+  "Q07_Category_Volume": {
+    "title": "Category-wise maintenance volume",
+    "row_count": 7,
+    "rows": [
+      {
+        "category_id": "CAT-02",
+        "category_name": "HVAC and Air Conditioning",
+        "total_requests": 278,
+        "pct_of_total": 22.24,
+        "open_requests": 32,
+        "avg_resolution_hours": 16.32
+      },
+      {
+        "category_id": "CAT-05",
+        "category_name": "Lighting",
+        "total_requests": 208,
+        "pct_of_total": 16.64,
+        "open_requests": 17,
+        "avg_resolution_hours": 20.17
+      },
+      {
+        "category_id": "CAT-03",
+        "category_name": "Electrical Systems",
+        "total_requests": 206,
+        "pct_of_total": 16.48,
+        "open_requests": 8,
+        "avg_resolution_hours": 13.32
+      },
+      {
+        "category_id": "CAT-04",
+        "category_name": "Plumbing and Water Leakage",
+        "total_requests": 187,
+        "pct_of_total": 14.96,
+        "open_requests": 18,
+        "avg_resolution_hours": 20.06
+      },
+      {
+        "category_id": "CAT-06",
+        "category_name": "Access Control",
+        "total_requests": 154,
+        "pct_of_total": 12.32,
+        "open_requests": 13,
+        "avg_resolution_hours": 14.49
+      },
+      {
+        "category_id": "CAT-07",
+        "category_name": "General Building Maintenance",
+        "total_requests": 115,
+        "pct_of_total": 9.2,
+        "open_requests": 10,
+        "avg_resolution_hours": 29.51
+      },
+      {
+        "category_id": "CAT-01",
+        "category_name": "Elevators and Lifts",
+        "total_requests": 102,
+        "pct_of_total": 8.16,
+        "open_requests": 12,
+        "avg_resolution_hours": 10.77
+      }
+    ]
+  },
+  "Q08_Technician_Workload": {
+    "title": "Technician workload",
+    "row_count": 6,
+    "rows": [
+      {
+        "technician_id": "TECH-02",
+        "technician_name": "Ramesh Patel",
+        "specialty": "Electrical Systems",
+        "total_assigned": 385,
+        "active_workload": 21,
+        "completed_tickets": 364,
+        "sla_compliance_pct": 89.01
+      },
+      {
+        "technician_id": "TECH-01",
+        "technician_name": "Vikram Rao",
+        "specialty": "HVAC and Air Conditioning",
+        "total_assigned": 265,
+        "active_workload": 28,
+        "completed_tickets": 237,
+        "sla_compliance_pct": 92.41
+      },
+      {
+        "technician_id": "TECH-04",
+        "technician_name": "Deepak Singh",
+        "specialty": "Plumbing and Water Leakage",
+        "total_assigned": 182,
+        "active_workload": 13,
+        "completed_tickets": 169,
+        "sla_compliance_pct": 82.25
+      },
+      {
+        "technician_id": "TECH-05",
+        "technician_name": "Karthik Menon",
+        "specialty": "Access Control",
+        "total_assigned": 150,
+        "active_workload": 13,
+        "completed_tickets": 137,
+        "sla_compliance_pct": 89.05
+      },
+      {
+        "technician_id": "TECH-06",
+        "technician_name": "Manoj Kumar",
+        "specialty": "General Building Maintenance",
+        "total_assigned": 129,
+        "active_workload": 8,
+        "completed_tickets": 121,
+        "sla_compliance_pct": 90.91
+      },
+      {
+        "technician_id": "TECH-03",
+        "technician_name": "Suresh Iyer",
+        "specialty": "Elevators and Lifts",
+        "total_assigned": 124,
+        "active_workload": 12,
+        "completed_tickets": 112,
+        "sla_compliance_pct": 85.71
+      }
+    ]
+  },
+  "Q09_Overdue_Requests": {
+    "title": "Overdue active requests at 2026-12-01 23:59:00",
+    "row_count": 101,
+    "rows": [
+      {
+        "ticket_id": "SBSM-2026-1126",
+        "building_name": "Apex Tower B",
+        "floor_code": "F06",
+        "category_name": "Electrical Systems",
+        "priority": "Critical",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-23 15:31:00",
+        "hours_overdue": 200.47
+      },
+      {
+        "ticket_id": "SBSM-2026-1127",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "Electrical Systems",
+        "priority": "Critical",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-23 16:57:02",
+        "hours_overdue": 199.03
+      },
+      {
+        "ticket_id": "SBSM-2026-1122",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F03",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-23 21:05:57",
+        "hours_overdue": 194.88
+      },
+      {
+        "ticket_id": "SBSM-2026-1123",
+        "building_name": "Apex Tower A",
+        "floor_code": "G",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-23 21:23:44",
+        "hours_overdue": 194.59
+      },
+      {
+        "ticket_id": "SBSM-2026-1124",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-23 21:25:14",
+        "hours_overdue": 194.56
+      },
+      {
+        "ticket_id": "SBSM-2026-1130",
+        "building_name": "Apex Tower A",
+        "floor_code": "F08",
+        "category_name": "General Building Maintenance",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-24 02:54:19",
+        "hours_overdue": 189.08
+      },
+      {
+        "ticket_id": "SBSM-2026-1125",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "Access Control",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-24 10:06:38",
+        "hours_overdue": 181.87
+      },
+      {
+        "ticket_id": "SBSM-2026-1132",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F01",
+        "category_name": "General Building Maintenance",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-24 15:11:42",
+        "hours_overdue": 176.79
+      },
+      {
+        "ticket_id": "SBSM-2026-1142",
+        "building_name": "Apex Tower B",
+        "floor_code": "F01",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Critical",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-24 16:52:55",
+        "hours_overdue": 175.1
+      },
+      {
+        "ticket_id": "SBSM-2026-1133",
+        "building_name": "Apex Tower B",
+        "floor_code": "F02",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-24 17:04:16",
+        "hours_overdue": 174.91
+      },
+      {
+        "ticket_id": "SBSM-2026-1134",
+        "building_name": "Apex Tower A",
+        "floor_code": "F08",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-24 17:06:44",
+        "hours_overdue": 174.87
+      },
+      {
+        "ticket_id": "SBSM-2026-1136",
+        "building_name": "Apex Tower B",
+        "floor_code": "F04",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-24 19:18:24",
+        "hours_overdue": 172.68
+      },
+      {
+        "ticket_id": "SBSM-2026-1137",
+        "building_name": "Apex Tower B",
+        "floor_code": "F03",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-24 20:45:11",
+        "hours_overdue": 171.23
+      },
+      {
+        "ticket_id": "SBSM-2026-1141",
+        "building_name": "Apex Tower A",
+        "floor_code": "F02",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-25 00:50:32",
+        "hours_overdue": 167.14
+      },
+      {
+        "ticket_id": "SBSM-2026-1144",
+        "building_name": "Apex Tower A",
+        "floor_code": "F01",
+        "category_name": "Access Control",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-25 01:51:31",
+        "hours_overdue": 166.12
+      },
+      {
+        "ticket_id": "SBSM-2026-1148",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "General Building Maintenance",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-25 04:43:42",
+        "hours_overdue": 163.25
+      },
+      {
+        "ticket_id": "SBSM-2026-1151",
+        "building_name": "Apex Tower B",
+        "floor_code": "F08",
+        "category_name": "Lighting",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-25 08:24:52",
+        "hours_overdue": 159.57
+      },
+      {
+        "ticket_id": "SBSM-2026-1138",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F05",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-25 09:58:07",
+        "hours_overdue": 158.01
+      },
+      {
+        "ticket_id": "SBSM-2026-1149",
+        "building_name": "Apex Tower B",
+        "floor_code": "B1",
+        "category_name": "Electrical Systems",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-25 16:52:26",
+        "hours_overdue": 151.11
+      },
+      {
+        "ticket_id": "SBSM-2026-1150",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F04",
+        "category_name": "General Building Maintenance",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-25 19:29:59",
+        "hours_overdue": 148.48
+      },
+      {
+        "ticket_id": "SBSM-2026-1157",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "G",
+        "category_name": "Electrical Systems",
+        "priority": "Critical",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-25 20:08:38",
+        "hours_overdue": 147.84
+      },
+      {
+        "ticket_id": "SBSM-2026-1153",
+        "building_name": "Apex Tower A",
+        "floor_code": "F04",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-25 23:07:37",
+        "hours_overdue": 144.86
+      },
+      {
+        "ticket_id": "SBSM-2026-1159",
+        "building_name": "Apex Tower A",
+        "floor_code": "F06",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Critical",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-25 23:16:38",
+        "hours_overdue": 144.71
+      },
+      {
+        "ticket_id": "SBSM-2026-1154",
+        "building_name": "Apex Tower A",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-26 00:58:36",
+        "hours_overdue": 143.01
+      },
+      {
+        "ticket_id": "SBSM-2026-1155",
+        "building_name": "Apex Tower B",
+        "floor_code": "F05",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-26 02:46:51",
+        "hours_overdue": 141.2
+      },
+      {
+        "ticket_id": "SBSM-2026-1152",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-26 08:31:26",
+        "hours_overdue": 135.46
+      },
+      {
+        "ticket_id": "SBSM-2026-1121",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Low",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-26 08:41:04",
+        "hours_overdue": 135.3
+      },
+      {
+        "ticket_id": "SBSM-2026-1128",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F01",
+        "category_name": "Lighting",
+        "priority": "Low",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-26 12:57:13",
+        "hours_overdue": 131.03
+      },
+      {
+        "ticket_id": "SBSM-2026-1156",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-26 16:01:42",
+        "hours_overdue": 127.96
+      },
+      {
+        "ticket_id": "SBSM-2026-1135",
+        "building_name": "Apex Tower B",
+        "floor_code": "F05",
+        "category_name": "Lighting",
+        "priority": "Low",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-26 18:02:05",
+        "hours_overdue": 125.95
+      },
+      {
+        "ticket_id": "SBSM-2026-1158",
+        "building_name": "Apex Tower A",
+        "floor_code": "F07",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-26 18:29:16",
+        "hours_overdue": 125.5
+      },
+      {
+        "ticket_id": "SBSM-2026-1160",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-26 20:05:22",
+        "hours_overdue": 123.89
+      },
+      {
+        "ticket_id": "SBSM-2026-1169",
+        "building_name": "Apex Tower B",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-26 23:04:35",
+        "hours_overdue": 120.91
+      },
+      {
+        "ticket_id": "SBSM-2026-1170",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "G",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-26 23:13:20",
+        "hours_overdue": 120.76
+      },
+      {
+        "ticket_id": "SBSM-2026-1173",
+        "building_name": "Apex Tower B",
+        "floor_code": "B1",
+        "category_name": "General Building Maintenance",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-27 04:39:30",
+        "hours_overdue": 115.32
+      },
+      {
+        "ticket_id": "SBSM-2026-1161",
+        "building_name": "Apex Tower B",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-27 08:32:13",
+        "hours_overdue": 111.45
+      },
+      {
+        "ticket_id": "SBSM-2026-1139",
+        "building_name": "Apex Tower B",
+        "floor_code": "F08",
+        "category_name": "Electrical Systems",
+        "priority": "Low",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-27 10:00:09",
+        "hours_overdue": 109.98
+      },
+      {
+        "ticket_id": "SBSM-2026-1166",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F01",
+        "category_name": "Elevators and Lifts",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-27 10:20:12",
+        "hours_overdue": 109.65
+      },
+      {
+        "ticket_id": "SBSM-2026-1167",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F05",
+        "category_name": "Access Control",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-27 10:31:56",
+        "hours_overdue": 109.45
+      },
+      {
+        "ticket_id": "SBSM-2026-1168",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-27 10:57:48",
+        "hours_overdue": 109.02
+      },
+      {
+        "ticket_id": "SBSM-2026-1171",
+        "building_name": "Apex Tower B",
+        "floor_code": "B1",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-27 12:11:25",
+        "hours_overdue": 107.79
+      },
+      {
+        "ticket_id": "SBSM-2026-1140",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "General Building Maintenance",
+        "priority": "Low",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-27 12:18:12",
+        "hours_overdue": 107.68
+      },
+      {
+        "ticket_id": "SBSM-2026-1177",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "G",
+        "category_name": "Access Control",
+        "priority": "Critical",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-27 13:02:51",
+        "hours_overdue": 106.94
+      },
+      {
+        "ticket_id": "SBSM-2026-1143",
+        "building_name": "Apex Tower A",
+        "floor_code": "F01",
+        "category_name": "Lighting",
+        "priority": "Low",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-27 13:32:13",
+        "hours_overdue": 106.45
+      },
+      {
+        "ticket_id": "SBSM-2026-1145",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F05",
+        "category_name": "Lighting",
+        "priority": "Low",
+        "status": "Assigned",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-27 15:19:37",
+        "hours_overdue": 104.66
+      },
+      {
+        "ticket_id": "SBSM-2026-1146",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Low",
+        "status": "Assigned",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-27 15:44:27",
+        "hours_overdue": 104.24
+      },
+      {
+        "ticket_id": "SBSM-2026-1174",
+        "building_name": "Apex Tower B",
+        "floor_code": "B1",
+        "category_name": "General Building Maintenance",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Manoj Kumar",
+        "sla_due_at": "2026-11-27 16:53:35",
+        "hours_overdue": 103.09
+      },
+      {
+        "ticket_id": "SBSM-2026-1175",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Elevators and Lifts",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-27 17:47:07",
+        "hours_overdue": 102.2
+      },
+      {
+        "ticket_id": "SBSM-2026-1176",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F02",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-27 18:12:36",
+        "hours_overdue": 101.77
+      },
+      {
+        "ticket_id": "SBSM-2026-1179",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F03",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-27 22:27:05",
+        "hours_overdue": 97.53
+      },
+      {
+        "ticket_id": "SBSM-2026-1180",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-28 01:05:16",
+        "hours_overdue": 94.9
+      },
+      {
+        "ticket_id": "SBSM-2026-1181",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-28 01:40:49",
+        "hours_overdue": 94.3
+      },
+      {
+        "ticket_id": "SBSM-2026-1182",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "Access Control",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-28 14:58:35",
+        "hours_overdue": 81.01
+      },
+      {
+        "ticket_id": "SBSM-2026-1183",
+        "building_name": "Apex Tower B",
+        "floor_code": "F07",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-28 18:33:55",
+        "hours_overdue": 77.42
+      },
+      {
+        "ticket_id": "SBSM-2026-1185",
+        "building_name": "Apex Tower B",
+        "floor_code": "G",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-28 23:05:44",
+        "hours_overdue": 72.89
+      },
+      {
+        "ticket_id": "SBSM-2026-1187",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F03",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-28 23:32:46",
+        "hours_overdue": 72.44
+      },
+      {
+        "ticket_id": "SBSM-2026-1190",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 00:23:26",
+        "hours_overdue": 71.59
+      },
+      {
+        "ticket_id": "SBSM-2026-1194",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "G",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-29 01:56:01",
+        "hours_overdue": 70.05
+      },
+      {
+        "ticket_id": "SBSM-2026-1196",
+        "building_name": "Apex Tower A",
+        "floor_code": "G",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 02:23:05",
+        "hours_overdue": 69.6
+      },
+      {
+        "ticket_id": "SBSM-2026-1197",
+        "building_name": "Apex Tower B",
+        "floor_code": "F08",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-29 02:31:08",
+        "hours_overdue": 69.46
+      },
+      {
+        "ticket_id": "SBSM-2026-1198",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-29 03:02:52",
+        "hours_overdue": 68.94
+      },
+      {
+        "ticket_id": "SBSM-2026-1201",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-29 05:25:33",
+        "hours_overdue": 66.56
+      },
+      {
+        "ticket_id": "SBSM-2026-1163",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Access Control",
+        "priority": "Low",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-29 09:10:30",
+        "hours_overdue": 62.81
+      },
+      {
+        "ticket_id": "SBSM-2026-1164",
+        "building_name": "Apex Tower B",
+        "floor_code": "F04",
+        "category_name": "Lighting",
+        "priority": "Low",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-29 09:38:57",
+        "hours_overdue": 62.33
+      },
+      {
+        "ticket_id": "SBSM-2026-1184",
+        "building_name": "Apex Tower A",
+        "floor_code": "F06",
+        "category_name": "Elevators and Lifts",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-29 09:51:09",
+        "hours_overdue": 62.13
+      },
+      {
+        "ticket_id": "SBSM-2026-1165",
+        "building_name": "Apex Tower B",
+        "floor_code": "F01",
+        "category_name": "General Building Maintenance",
+        "priority": "Low",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 10:05:23",
+        "hours_overdue": 61.89
+      },
+      {
+        "ticket_id": "SBSM-2026-1186",
+        "building_name": "Apex Tower B",
+        "floor_code": "F01",
+        "category_name": "Access Control",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-29 11:21:43",
+        "hours_overdue": 60.62
+      },
+      {
+        "ticket_id": "SBSM-2026-1188",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 12:03:55",
+        "hours_overdue": 59.92
+      },
+      {
+        "ticket_id": "SBSM-2026-1191",
+        "building_name": "Apex Tower A",
+        "floor_code": "F06",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-29 12:54:39",
+        "hours_overdue": 59.07
+      },
+      {
+        "ticket_id": "SBSM-2026-1193",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 13:28:29",
+        "hours_overdue": 58.51
+      },
+      {
+        "ticket_id": "SBSM-2026-1195",
+        "building_name": "Apex Tower A",
+        "floor_code": "F07",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-29 14:17:13",
+        "hours_overdue": 57.7
+      },
+      {
+        "ticket_id": "SBSM-2026-1208",
+        "building_name": "Apex Tower B",
+        "floor_code": "G",
+        "category_name": "Elevators and Lifts",
+        "priority": "Critical",
+        "status": "In Progress",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-29 14:59:15",
+        "hours_overdue": 57.0
+      },
+      {
+        "ticket_id": "SBSM-2026-1200",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "Elevators and Lifts",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-29 15:53:26",
+        "hours_overdue": 56.09
+      },
+      {
+        "ticket_id": "SBSM-2026-1206",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "Access Control",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-29 22:34:09",
+        "hours_overdue": 49.41
+      },
+      {
+        "ticket_id": "SBSM-2026-1214",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-30 02:07:10",
+        "hours_overdue": 45.86
+      },
+      {
+        "ticket_id": "SBSM-2026-1215",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F05",
+        "category_name": "Access Control",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-30 02:23:41",
+        "hours_overdue": 45.59
+      },
+      {
+        "ticket_id": "SBSM-2026-1220",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Electrical Systems",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-30 04:33:35",
+        "hours_overdue": 43.42
+      },
+      {
+        "ticket_id": "SBSM-2026-1221",
+        "building_name": "Apex Tower A",
+        "floor_code": "F05",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-11-30 05:04:06",
+        "hours_overdue": 42.91
+      },
+      {
+        "ticket_id": "SBSM-2026-1203",
+        "building_name": "Apex Tower A",
+        "floor_code": "F04",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-30 08:22:53",
+        "hours_overdue": 39.6
+      },
+      {
+        "ticket_id": "SBSM-2026-1178",
+        "building_name": "Apex Tower B",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Low",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-30 10:19:15",
+        "hours_overdue": 37.66
+      },
+      {
+        "ticket_id": "SBSM-2026-1212",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-11-30 12:49:12",
+        "hours_overdue": 35.16
+      },
+      {
+        "ticket_id": "SBSM-2026-1213",
+        "building_name": "Apex Tower B",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-11-30 12:49:53",
+        "hours_overdue": 35.15
+      },
+      {
+        "ticket_id": "SBSM-2026-1237",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Critical",
+        "status": "On Hold",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-30 20:12:42",
+        "hours_overdue": 27.77
+      },
+      {
+        "ticket_id": "SBSM-2026-1225",
+        "building_name": "Apex Tower B",
+        "floor_code": "F04",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-11-30 21:07:04",
+        "hours_overdue": 26.87
+      },
+      {
+        "ticket_id": "SBSM-2026-1226",
+        "building_name": "Apex Tower A",
+        "floor_code": "F08",
+        "category_name": "Electrical Systems",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-11-30 22:35:32",
+        "hours_overdue": 25.39
+      },
+      {
+        "ticket_id": "SBSM-2026-1228",
+        "building_name": "Apex Tower A",
+        "floor_code": "F07",
+        "category_name": "Access Control",
+        "priority": "High",
+        "status": "In Progress",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-11-30 22:54:08",
+        "hours_overdue": 25.08
+      },
+      {
+        "ticket_id": "SBSM-2026-1231",
+        "building_name": "Apex Tower B",
+        "floor_code": "F04",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 01:20:02",
+        "hours_overdue": 22.65
+      },
+      {
+        "ticket_id": "SBSM-2026-1232",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F02",
+        "category_name": "Access Control",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-12-01 02:37:12",
+        "hours_overdue": 21.36
+      },
+      {
+        "ticket_id": "SBSM-2026-1233",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "Electrical Systems",
+        "priority": "High",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-12-01 02:42:21",
+        "hours_overdue": 21.28
+      },
+      {
+        "ticket_id": "SBSM-2026-1234",
+        "building_name": "Apex Tower A",
+        "floor_code": "F01",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-12-01 03:25:43",
+        "hours_overdue": 20.55
+      },
+      {
+        "ticket_id": "SBSM-2026-1224",
+        "building_name": "Apex Tower A",
+        "floor_code": "F04",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 08:26:44",
+        "hours_overdue": 15.54
+      },
+      {
+        "ticket_id": "SBSM-2026-1243",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "High",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-12-01 08:38:20",
+        "hours_overdue": 15.34
+      },
+      {
+        "ticket_id": "SBSM-2026-1227",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F03",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 10:38:20",
+        "hours_overdue": 13.34
+      },
+      {
+        "ticket_id": "SBSM-2026-1192",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "Access Control",
+        "priority": "Low",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "sla_due_at": "2026-12-01 13:16:16",
+        "hours_overdue": 10.71
+      },
+      {
+        "ticket_id": "SBSM-2026-1199",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F02",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Low",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 15:19:37",
+        "hours_overdue": 8.66
+      },
+      {
+        "ticket_id": "SBSM-2026-1238",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "sla_due_at": "2026-12-01 16:39:49",
+        "hours_overdue": 7.32
+      },
+      {
+        "ticket_id": "SBSM-2026-1239",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Open",
+        "assigned_technician": "UNASSIGNED",
+        "sla_due_at": "2026-12-01 16:56:12",
+        "hours_overdue": 7.05
+      },
+      {
+        "ticket_id": "SBSM-2026-1240",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "sla_due_at": "2026-12-01 16:56:43",
+        "hours_overdue": 7.04
+      },
+      {
+        "ticket_id": "SBSM-2026-1241",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F06",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Assigned",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 17:00:29",
+        "hours_overdue": 6.98
+      },
+      {
+        "ticket_id": "SBSM-2026-1242",
+        "building_name": "Apex Tower B",
+        "floor_code": "F03",
+        "category_name": "Elevators and Lifts",
+        "priority": "Medium",
+        "status": "On Hold",
+        "assigned_technician": "Suresh Iyer",
+        "sla_due_at": "2026-12-01 17:02:24",
+        "hours_overdue": 6.94
+      },
+      {
+        "ticket_id": "SBSM-2026-1250",
+        "building_name": "Apex Tower A",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Critical",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "sla_due_at": "2026-12-01 19:42:43",
+        "hours_overdue": 4.27
+      }
+    ]
+  },
+  "Q10_Monthly_Trends": {
+    "title": "Monthly ticket trends",
+    "row_count": 13,
+    "rows": [
+      {
+        "year_month": "2025-12",
+        "total_tickets": 68,
+        "closed_tickets": 68,
+        "sla_compliance_pct": 88.24,
+        "avg_resolution_hours": 17.1
+      },
+      {
+        "year_month": "2026-01",
+        "total_tickets": 70,
+        "closed_tickets": 70,
+        "sla_compliance_pct": 94.29,
+        "avg_resolution_hours": 16.63
+      },
+      {
+        "year_month": "2026-02",
+        "total_tickets": 75,
+        "closed_tickets": 75,
+        "sla_compliance_pct": 90.67,
+        "avg_resolution_hours": 14.44
+      },
+      {
+        "year_month": "2026-03",
+        "total_tickets": 102,
+        "closed_tickets": 102,
+        "sla_compliance_pct": 84.31,
+        "avg_resolution_hours": 18.04
+      },
+      {
+        "year_month": "2026-04",
+        "total_tickets": 103,
+        "closed_tickets": 103,
+        "sla_compliance_pct": 88.35,
+        "avg_resolution_hours": 15.31
+      },
+      {
+        "year_month": "2026-05",
+        "total_tickets": 105,
+        "closed_tickets": 105,
+        "sla_compliance_pct": 93.33,
+        "avg_resolution_hours": 17.45
+      },
+      {
+        "year_month": "2026-06",
+        "total_tickets": 90,
+        "closed_tickets": 90,
+        "sla_compliance_pct": 87.78,
+        "avg_resolution_hours": 19.37
+      },
+      {
+        "year_month": "2026-07",
+        "total_tickets": 115,
+        "closed_tickets": 115,
+        "sla_compliance_pct": 93.04,
+        "avg_resolution_hours": 14.89
+      },
+      {
+        "year_month": "2026-08",
+        "total_tickets": 126,
+        "closed_tickets": 126,
+        "sla_compliance_pct": 87.3,
+        "avg_resolution_hours": 19.87
+      },
+      {
+        "year_month": "2026-09",
+        "total_tickets": 114,
+        "closed_tickets": 114,
+        "sla_compliance_pct": 85.96,
+        "avg_resolution_hours": 19.76
+      },
+      {
+        "year_month": "2026-10",
+        "total_tickets": 93,
+        "closed_tickets": 93,
+        "sla_compliance_pct": 83.87,
+        "avg_resolution_hours": 19.12
+      },
+      {
+        "year_month": "2026-11",
+        "total_tickets": 182,
+        "closed_tickets": 76,
+        "sla_compliance_pct": 86.84,
+        "avg_resolution_hours": 17.59
+      },
+      {
+        "year_month": "2026-12",
+        "total_tickets": 7,
+        "closed_tickets": 3,
+        "sla_compliance_pct": 100.0,
+        "avg_resolution_hours": 7.05
+      }
+    ]
+  },
+  "Q11_Critical_Backlog": {
+    "title": "Critical backlog",
+    "row_count": 9,
+    "rows": [
+      {
+        "ticket_id": "SBSM-2026-1126",
+        "building_name": "Apex Tower B",
+        "floor_code": "F06",
+        "category_name": "Electrical Systems",
+        "status": "On Hold",
+        "assigned_technician": "Ramesh Patel",
+        "created_at": "2026-11-23 11:31:00",
+        "sla_due_at": "2026-11-23 15:31:00",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1127",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F01",
+        "category_name": "Electrical Systems",
+        "status": "Assigned",
+        "assigned_technician": "Ramesh Patel",
+        "created_at": "2026-11-23 12:57:02",
+        "sla_due_at": "2026-11-23 16:57:02",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1142",
+        "building_name": "Apex Tower B",
+        "floor_code": "F01",
+        "category_name": "HVAC and Air Conditioning",
+        "status": "In Progress",
+        "assigned_technician": "Vikram Rao",
+        "created_at": "2026-11-24 12:52:55",
+        "sla_due_at": "2026-11-24 16:52:55",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1157",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "G",
+        "category_name": "Electrical Systems",
+        "status": "In Progress",
+        "assigned_technician": "Ramesh Patel",
+        "created_at": "2026-11-25 16:08:38",
+        "sla_due_at": "2026-11-25 20:08:38",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1159",
+        "building_name": "Apex Tower A",
+        "floor_code": "F06",
+        "category_name": "Plumbing and Water Leakage",
+        "status": "In Progress",
+        "assigned_technician": "Deepak Singh",
+        "created_at": "2026-11-25 19:16:38",
+        "sla_due_at": "2026-11-25 23:16:38",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1177",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "G",
+        "category_name": "Access Control",
+        "status": "Assigned",
+        "assigned_technician": "Karthik Menon",
+        "created_at": "2026-11-27 09:02:51",
+        "sla_due_at": "2026-11-27 13:02:51",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1208",
+        "building_name": "Apex Tower B",
+        "floor_code": "G",
+        "category_name": "Elevators and Lifts",
+        "status": "In Progress",
+        "assigned_technician": "Suresh Iyer",
+        "created_at": "2026-11-29 10:59:15",
+        "sla_due_at": "2026-11-29 14:59:15",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1237",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "Plumbing and Water Leakage",
+        "status": "On Hold",
+        "assigned_technician": "Deepak Singh",
+        "created_at": "2026-11-30 16:12:42",
+        "sla_due_at": "2026-11-30 20:12:42",
+        "sla_state": "OVERDUE"
+      },
+      {
+        "ticket_id": "SBSM-2026-1250",
+        "building_name": "Apex Tower A",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "status": "On Hold",
+        "assigned_technician": "Vikram Rao",
+        "created_at": "2026-12-01 15:42:43",
+        "sla_due_at": "2026-12-01 19:42:43",
+        "sla_state": "OVERDUE"
+      }
+    ]
+  },
+  "Q12_Missing_Assignment": {
+    "title": "Requests with missing assignment information",
+    "row_count": 15,
+    "rows": [
+      {
+        "ticket_id": "SBSM-2026-1122",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F03",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-23 09:05:57",
+        "sla_due_at": "2026-11-23 21:05:57"
+      },
+      {
+        "ticket_id": "SBSM-2026-1130",
+        "building_name": "Apex Tower A",
+        "floor_code": "F08",
+        "category_name": "General Building Maintenance",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-23 14:54:19",
+        "sla_due_at": "2026-11-24 02:54:19"
+      },
+      {
+        "ticket_id": "SBSM-2026-1138",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F05",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "Open",
+        "created_at": "2026-11-24 09:58:07",
+        "sla_due_at": "2026-11-25 09:58:07"
+      },
+      {
+        "ticket_id": "SBSM-2026-1140",
+        "building_name": "Apex Tower A",
+        "floor_code": "B1",
+        "category_name": "General Building Maintenance",
+        "priority": "Low",
+        "status": "Open",
+        "created_at": "2026-11-24 12:18:12",
+        "sla_due_at": "2026-11-27 12:18:12"
+      },
+      {
+        "ticket_id": "SBSM-2026-1163",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Access Control",
+        "priority": "Low",
+        "status": "Open",
+        "created_at": "2026-11-26 09:10:30",
+        "sla_due_at": "2026-11-29 09:10:30"
+      },
+      {
+        "ticket_id": "SBSM-2026-1181",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-27 13:40:49",
+        "sla_due_at": "2026-11-28 01:40:49"
+      },
+      {
+        "ticket_id": "SBSM-2026-1197",
+        "building_name": "Apex Tower B",
+        "floor_code": "F08",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-28 14:31:08",
+        "sla_due_at": "2026-11-29 02:31:08"
+      },
+      {
+        "ticket_id": "SBSM-2026-1210",
+        "building_name": "Apex Tower A",
+        "floor_code": "F06",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Low",
+        "status": "Open",
+        "created_at": "2026-11-29 11:54:27",
+        "sla_due_at": "2026-12-02 11:54:27"
+      },
+      {
+        "ticket_id": "SBSM-2026-1212",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F05",
+        "category_name": "HVAC and Air Conditioning",
+        "priority": "Medium",
+        "status": "Open",
+        "created_at": "2026-11-29 12:49:12",
+        "sla_due_at": "2026-11-30 12:49:12"
+      },
+      {
+        "ticket_id": "SBSM-2026-1216",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F02",
+        "category_name": "General Building Maintenance",
+        "priority": "Low",
+        "status": "Open",
+        "created_at": "2026-11-29 14:33:33",
+        "sla_due_at": "2026-12-02 14:33:33"
+      },
+      {
+        "ticket_id": "SBSM-2026-1220",
+        "building_name": "Horizon Corporate Plaza",
+        "floor_code": "F04",
+        "category_name": "Electrical Systems",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-29 16:33:35",
+        "sla_due_at": "2026-11-30 04:33:35"
+      },
+      {
+        "ticket_id": "SBSM-2026-1234",
+        "building_name": "Apex Tower A",
+        "floor_code": "F01",
+        "category_name": "Elevators and Lifts",
+        "priority": "High",
+        "status": "Open",
+        "created_at": "2026-11-30 15:25:43",
+        "sla_due_at": "2026-12-01 03:25:43"
+      },
+      {
+        "ticket_id": "SBSM-2026-1239",
+        "building_name": "Apex Tower A",
+        "floor_code": "F03",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Open",
+        "created_at": "2026-11-30 16:56:12",
+        "sla_due_at": "2026-12-01 16:56:12"
+      },
+      {
+        "ticket_id": "SBSM-2026-1247",
+        "building_name": "Apex Tower B",
+        "floor_code": "F05",
+        "category_name": "Plumbing and Water Leakage",
+        "priority": "Medium",
+        "status": "Open",
+        "created_at": "2026-12-01 12:32:03",
+        "sla_due_at": "2026-12-02 12:32:03"
+      },
+      {
+        "ticket_id": "SBSM-2026-1249",
+        "building_name": "Crest Innovation Hub",
+        "floor_code": "F04",
+        "category_name": "Lighting",
+        "priority": "Medium",
+        "status": "Open",
+        "created_at": "2026-12-01 15:10:06",
+        "sla_due_at": "2026-12-02 15:10:06"
+      }
+    ]
+  }
+}

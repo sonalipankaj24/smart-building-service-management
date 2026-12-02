@@ -1,0 +1,126 @@
+-- Smart Building Service Management System (SBSM)
+-- Power BI DAX Measures & Calculated Tables
+-- Organization: Apex Commercial Properties Pvt. Ltd. (Simulated Case Study)
+-- Note: Aligns 100% with SQL Queries & Excel Workbook via RULE-08.
+
+-- ============================================================
+-- 1. CALCULATED DATE TABLE (Create via Modeling -> New Table)
+-- ============================================================
+DimDate =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2025, 12, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "MMM" ),
+    "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Quarter", "Q" & FORMAT ( [Date], "Q" )
+)
+
+-- ============================================================
+-- 2. CALCULATED COLUMNS ON FactMaintenanceRequests
+-- ============================================================
+-- Submission Date (for relationship to DimDate[Date]):
+-- SubmissionDate = DATEVALUE ( FactMaintenanceRequests[submission_timestamp] )
+
+-- Snapshot Reference Date/Time (2026-12-01 23:59:00) for Backlog Aging:
+-- BacklogAgingDays =
+-- IF (
+--     FactMaintenanceRequests[ticket_group] = "Open",
+--     DATEDIFF ( DATEVALUE ( FactMaintenanceRequests[submission_timestamp] ), DATE ( 2026, 12, 1 ), DAY ),
+--     BLANK ()
+-- )
+
+-- BacklogAgingBucket =
+-- SWITCH (
+--     TRUE (),
+--     ISBLANK ( FactMaintenanceRequests[BacklogAgingDays] ), "Closed",
+--     FactMaintenanceRequests[BacklogAgingDays] <= 1, "0-1 Days",
+--     FactMaintenanceRequests[BacklogAgingDays] <= 3, "2-3 Days",
+--     FactMaintenanceRequests[BacklogAgingDays] <= 7, "4-7 Days",
+--     "8+ Days"
+-- )
+
+-- ============================================================
+-- 3. CORE KPI MEASURES (Create in _Measures table or Fact table)
+-- ============================================================
+
+Total Requests =
+COUNTROWS ( FactMaintenanceRequests )
+
+Open Requests =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[status] IN { "Open", "Assigned", "In Progress", "On Hold" }
+)
+
+Closed Requests =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[status] IN { "Resolved", "Closed" }
+)
+
+SLA Met Count =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[sla_met_flag] = 1
+)
+
+SLA Breached Count =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[sla_met_flag] = 0
+)
+
+SLA Compliance % =
+DIVIDE (
+    [SLA Met Count],
+    [SLA Met Count] + [SLA Breached Count],
+    0
+)
+
+Average Assignment Time (Hrs) =
+AVERAGE ( FactMaintenanceRequests[assignment_time_hours] )
+
+Average Resolution Time (Hrs) =
+AVERAGE ( FactMaintenanceRequests[resolution_time_hours] )
+
+Overdue Active Requests =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[ticket_group] = "Open",
+    FactMaintenanceRequests[is_overdue] = 1
+)
+
+Total SLA Overdue & Breached =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[is_overdue] = 1
+)
+
+Critical Backlog =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[priority] = "Critical",
+    FactMaintenanceRequests[ticket_group] = "Open"
+)
+
+Critical & High Overdue Active =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    FactMaintenanceRequests[priority] IN { "Critical", "High" },
+    FactMaintenanceRequests[ticket_group] = "Open",
+    FactMaintenanceRequests[is_overdue] = 1
+)
+
+Unassigned Requests =
+CALCULATE (
+    COUNTROWS ( FactMaintenanceRequests ),
+    ISBLANK ( FactMaintenanceRequests[assigned_technician_id] )
+)
+
+Recurring Category Share % =
+DIVIDE (
+    [Total Requests],
+    CALCULATE ( [Total Requests], ALL ( dim_categories ) ),
+    0
+)

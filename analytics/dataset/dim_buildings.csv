@@ -1,0 +1,5 @@
+building_id,building_name,location_zone,total_floors,is_active
+BLD-01,Apex Tower A,North Block,10,1
+BLD-02,Apex Tower B,North Block,10,1
+BLD-03,Horizon Corporate Plaza,Central Plaza,7,1
+BLD-04,Crest Innovation Hub,East Wing,6,1

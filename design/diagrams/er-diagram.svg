@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 720" width="1180" height="720" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1180" height="720" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1180" height="54" fill="#0f172a"/>
+  <text x="28" y="34" fill="#ffffff" font-size="19" font-weight="700">Entity-Relationship Diagram (ERD) — Smart Building Service Management System</text>
+  <text x="980" y="34" fill="#94a3b8" font-size="12">11 Tables (3NF)</text>
+
+  <!-- Buildings -->
+  <rect x="30" y="80" width="210" height="120" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="30" y="80" width="210" height="28" rx="4" fill="#2563eb"/>
+  <text x="135" y="99" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Buildings</text>
+  <text x="42" y="126" font-size="11" fill="#0f172a">PK building_id (TEXT)</text>
+  <text x="42" y="144" font-size="11" fill="#334155">building_name, location_zone</text>
+  <text x="42" y="162" font-size="11" fill="#334155">total_floors, is_active</text>
+
+  <!-- Floors -->
+  <rect x="30" y="245" width="210" height="115" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="30" y="245" width="210" height="28" rx="4" fill="#2563eb"/>
+  <text x="135" y="264" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Floors</text>
+  <text x="42" y="291" font-size="11" fill="#0f172a">PK floor_id (INT)</text>
+  <text x="42" y="309" font-size="11" fill="#2563eb">FK building_id</text>
+  <text x="42" y="327" font-size="11" fill="#334155">floor_code, floor_name</text>
+
+  <!-- IssueCategories -->
+  <rect x="30" y="405" width="210" height="110" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+  <rect x="30" y="405" width="210" height="28" rx="4" fill="#0d9488"/>
+  <text x="135" y="424" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">IssueCategories</text>
+  <text x="42" y="451" font-size="11" fill="#0f172a">PK category_id (TEXT)</text>
+  <text x="42" y="469" font-size="11" fill="#334155">category_name, description</text>
+  <text x="42" y="487" font-size="11" fill="#334155">is_active</text>
+
+  <!-- SLARules -->
+  <rect x="30" y="555" width="210" height="125" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <rect x="30" y="555" width="210" height="28" rx="4" fill="#dc2626"/>
+  <text x="135" y="574" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">SLARules</text>
+  <text x="42" y="601" font-size="11" fill="#0f172a">PK priority (TEXT)</text>
+  <text x="42" y="619" font-size="11" fill="#334155">assignment_sla_hours</text>
+  <text x="42" y="637" font-size="11" fill="#334155">resolution_sla_hours</text>
+  <text x="42" y="655" font-size="11" fill="#334155">updated_at</text>
+
+  <!-- MaintenanceRequests (Center) -->
+  <rect x="380" y="160" width="320" height="330" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="380" y="160" width="320" height="32" rx="4" fill="#0f172a"/>
+  <text x="540" y="181" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">MaintenanceRequests (Fact / Core)</text>
+  <text x="395" y="212" font-size="11.5" font-weight="700" fill="#0f172a">PK request_id (INT) | UQ ticket_id</text>
+  <text x="395" y="232" font-size="11.5" fill="#2563eb">FK requester_id -> Users</text>
+  <text x="395" y="252" font-size="11.5" fill="#2563eb">FK building_id -> Buildings</text>
+  <text x="395" y="272" font-size="11.5" fill="#2563eb">FK floor_id -> Floors</text>
+  <text x="395" y="292" font-size="11.5" fill="#2563eb">FK category_id -> IssueCategories</text>
+  <text x="395" y="312" font-size="11.5" fill="#2563eb">FK priority -> SLARules</text>
+  <text x="395" y="332" font-size="11.5" fill="#2563eb">FK assigned_technician_id -> Technicians</text>
+  <text x="395" y="356" font-size="11.5" fill="#334155">title, description, photo_path</text>
+  <text x="395" y="376" font-size="11.5" fill="#334155">status (Open..Closed)</text>
+  <text x="395" y="396" font-size="11.5" fill="#334155">created_at, assigned_at, resolved_at</text>
+  <text x="395" y="416" font-size="11.5" fill="#334155">sla_target_hours, sla_due_at, sla_met</text>
+  <text x="395" y="436" font-size="11.5" fill="#334155">closed_at, updated_at</text>
+
+  <!-- Users -->
+  <rect x="415" y="545" width="250" height="145" rx="6" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="415" y="545" width="250" height="28" rx="4" fill="#4f46e5"/>
+  <text x="540" y="564" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Users</text>
+  <text x="428" y="591" font-size="11" fill="#0f172a">PK user_id (INT)</text>
+  <text x="428" y="609" font-size="11" fill="#334155">full_name, email (UQ), password_hash</text>
+  <text x="428" y="627" font-size="11" fill="#334155">role (Employee/Coord/Tech/Mgr/Admin)</text>
+  <text x="428" y="645" font-size="11" fill="#334155">department, phone, is_active</text>
+
+  <!-- Technicians -->
+  <rect x="860" y="80" width="280" height="125" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <rect x="860" y="80" width="280" height="28" rx="4" fill="#d97706"/>
+  <text x="1000" y="99" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Technicians</text>
+  <text x="874" y="126" font-size="11" fill="#0f172a">PK technician_id (TEXT)</text>
+  <text x="874" y="144" font-size="11" fill="#2563eb">FK user_id (UQ) -> Users</text>
+  <text x="874" y="162" font-size="11" fill="#334155">specialty, shift_window, is_available</text>
+
+  <!-- Assignments -->
+  <rect x="860" y="230" width="280" height="130" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="860" y="230" width="280" height="28" rx="4" fill="#7c3aed"/>
+  <text x="1000" y="249" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Assignments</text>
+  <text x="874" y="276" font-size="11" fill="#0f172a">PK assignment_id (INT)</text>
+  <text x="874" y="294" font-size="11" fill="#2563eb">FK request_id, technician_id, assigned_by</text>
+  <text x="874" y="312" font-size="11" fill="#334155">assigned_at, assignment_note, is_current</text>
+
+  <!-- StatusHistory -->
+  <rect x="860" y="385" width="280" height="125" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <rect x="860" y="385" width="280" height="28" rx="4" fill="#0284c7"/>
+  <text x="1000" y="404" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">StatusHistory</text>
+  <text x="874" y="431" font-size="11" fill="#0f172a">PK history_id (INT)</text>
+  <text x="874" y="449" font-size="11" fill="#2563eb">FK request_id, changed_by</text>
+  <text x="874" y="467" font-size="11" fill="#334155">old_status, new_status, changed_at, note</text>
+
+  <!-- ResolutionRecords -->
+  <rect x="860" y="535" width="280" height="125" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <rect x="860" y="535" width="280" height="28" rx="4" fill="#16a34a"/>
+  <text x="1000" y="554" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">ResolutionRecords</text>
+  <text x="874" y="581" font-size="11" fill="#0f172a">PK resolution_id (INT)</text>
+  <text x="874" y="599" font-size="11" fill="#2563eb">FK request_id (UQ), technician_id</text>
+  <text x="874" y="617" font-size="11" fill="#334155">resolution_notes, root_cause_tag, resolved_at</text>
+
+  <!-- Relationship Lines -->
+  <line x1="135" y1="200" x2="135" y2="245" stroke="#64748b" stroke-width="2"/>
+  <line x1="240" y1="140" x2="380" y2="245" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="240" y1="300" x2="380" y2="270" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="240" y1="450" x2="380" y2="295" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="240" y1="610" x2="380" y2="315" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="540" y1="490" x2="540" y2="545" stroke="#64748b" stroke-width="2"/>
+  <line x1="700" y1="230" x2="860" y2="145" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="700" y1="295" x2="860" y2="295" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="700" y1="360" x2="860" y2="445" stroke="#64748b" stroke-width="1.8"/>
+  <line x1="700" y1="420" x2="860" y2="590" stroke="#64748b" stroke-width="1.8"/>
+</svg>
